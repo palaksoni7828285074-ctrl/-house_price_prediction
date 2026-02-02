@@ -1,0 +1,24 @@
+======================================================================
+HOUSE PRICE PREDICTION MODEL - SUMMARY
+======================================================================
+
+Model: Linear Regression
+Training Date: 02-02-2026
+
+Dataset:
+  - Total Samples: 1000
+  - Training Samples: 800
+  - Testing Samples: 200
+  - Features: 7
+
+Performance Metrics:
+  - Test R² Score: 0.8922
+  - Test RMSE: $51,510.83
+  - Test MAE: $40,323.11
+
+Top 5 Important Features:
+  - size_sqft: 128665.83
+  - location_score: 52187.69
+  - num_rooms: 28493.18
+  - age_years: -13971.41
+  - has_garage: 13150.38
